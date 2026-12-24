@@ -4,8 +4,8 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/rdb"
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/rdb"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
 )
 
 type logReplay struct {

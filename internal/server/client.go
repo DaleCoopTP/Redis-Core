@@ -3,7 +3,7 @@ package server
 import (
 	"net"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
 )
 
 type client struct {

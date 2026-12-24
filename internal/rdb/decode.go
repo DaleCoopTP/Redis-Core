@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/store"
+	"github.com/DaleCoopTP/Redis-Core/internal/store"
 )
 
 func Decode(data []byte) (*store.Keyspace, error) {

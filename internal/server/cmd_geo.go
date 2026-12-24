@@ -7,9 +7,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/geo"
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
-	"github.com/codecrafters-io/redis-starter-go/internal/store"
+	"github.com/DaleCoopTP/Redis-Core/internal/geo"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/store"
 )
 
 func parsePoint(longitudeText, latitudeText string) (geo.Point, error) {

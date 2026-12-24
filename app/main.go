@@ -11,8 +11,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/config"
-	"github.com/codecrafters-io/redis-starter-go/internal/server"
+	"github.com/DaleCoopTP/Redis-Core/internal/config"
+	"github.com/DaleCoopTP/Redis-Core/internal/server"
 )
 
 func main() {

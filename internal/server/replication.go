@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/rdb"
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/rdb"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
 )
 
 const replicationHeartbeat = 10 * time.Second

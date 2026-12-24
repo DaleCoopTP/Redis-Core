@@ -1,6 +1,6 @@
 package server
 
-import "github.com/codecrafters-io/redis-starter-go/internal/resp"
+import "github.com/DaleCoopTP/Redis-Core/internal/resp"
 
 type handler func(s *Server, c *client, args []string) (resp.Value, error)
 

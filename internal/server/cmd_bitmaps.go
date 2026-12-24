@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
-	"github.com/codecrafters-io/redis-starter-go/internal/store"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/store"
 )
 
 const maxBitOffset = 1<<32 - 1

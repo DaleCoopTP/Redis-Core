@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/config"
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/config"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
 )
 
 const replyTimeout = 5 * time.Second

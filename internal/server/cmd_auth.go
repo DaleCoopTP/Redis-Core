@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
 )
 
 const errWrongPassword = resp.Error("WRONGPASS invalid username-password pair or user is disabled.")

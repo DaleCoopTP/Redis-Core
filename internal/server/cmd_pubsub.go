@@ -4,8 +4,8 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/glob"
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/glob"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
 )
 
 func (s *Server) subscribe(c *client, args []string) (resp.Value, error) {

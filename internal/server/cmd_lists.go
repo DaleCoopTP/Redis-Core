@@ -4,8 +4,8 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/resp"
-	"github.com/codecrafters-io/redis-starter-go/internal/store"
+	"github.com/DaleCoopTP/Redis-Core/internal/resp"
+	"github.com/DaleCoopTP/Redis-Core/internal/store"
 )
 
 func (s *Server) rpush(_ *client, args []string) (resp.Value, error) {

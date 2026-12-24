@@ -1,3 +1,3 @@
-module github.com/codecrafters-io/redis-starter-go
+module github.com/DaleCoopTP/Redis-Core
 
 go 1.27.0

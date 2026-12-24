@@ -14,10 +14,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/aof"
-	"github.com/codecrafters-io/redis-starter-go/internal/config"
-	"github.com/codecrafters-io/redis-starter-go/internal/rdb"
-	"github.com/codecrafters-io/redis-starter-go/internal/store"
+	"github.com/DaleCoopTP/Redis-Core/internal/aof"
+	"github.com/DaleCoopTP/Redis-Core/internal/config"
+	"github.com/DaleCoopTP/Redis-Core/internal/rdb"
+	"github.com/DaleCoopTP/Redis-Core/internal/store"
 )
 
 const (

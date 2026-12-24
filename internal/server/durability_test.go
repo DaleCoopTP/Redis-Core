@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/codecrafters-io/redis-starter-go/internal/rdb"
-	"github.com/codecrafters-io/redis-starter-go/internal/store"
+	"github.com/DaleCoopTP/Redis-Core/internal/rdb"
+	"github.com/DaleCoopTP/Redis-Core/internal/store"
 )
 
 const populate = `
