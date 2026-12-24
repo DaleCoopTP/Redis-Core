@@ -1,0 +1,5 @@
+.idea/
+.idea-backup/
+.DS_Store
+/dump.rdb
+/appendonlydir/
