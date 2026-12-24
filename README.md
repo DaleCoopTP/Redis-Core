@@ -18,20 +18,20 @@
 
 ## Возможности
 
-| Область                   | Команды и поведение                                                                         |
-| ------------------------- | ------------------------------------------------------------------------------------------- |
-| Строки                    | `SET` (`EX`, `PX`, `EXAT`, `PXAT`), `GET`, `INCR`, `STRLEN`                                 |
-| Ключи                     | `DEL`, `KEYS` с glob-шаблонами, `TYPE`, удаление истёкших ключей при обращении и по таймеру |
-| Списки                    | `RPUSH`, `LPUSH`, `LPOP`, `LLEN`, `LRANGE`, блокирующий `BLPOP`                             |
-| Потоки                    | `XADD`, `XRANGE`, `XREAD` с `BLOCK`                                                         |
-| Отсортированные множества | `ZADD`, `ZREM`, `ZRANK`, `ZRANGE`, `ZCARD`, `ZSCORE`                                        |
-| Геоданные                 | `GEOADD`, `GEOPOS`, `GEODIST`, `GEOSEARCH` по радиусу                                       |
-| Битовые карты             | `SETBIT`, `GETBIT`, `BITCOUNT`, `BITOP`                                                     |
-| Транзакции                | `MULTI`, `EXEC`, `DISCARD`, оптимистичная блокировка через `WATCH` и `UNWATCH`              |
-| Pub/Sub                   | `SUBSCRIBE`, `PSUBSCRIBE`, `UNSUBSCRIBE`, `PUNSUBSCRIBE`, `PUBLISH`                         |
-| Репликация                | Полная синхронизация, передача команд, автоматическое переподключение, `WAIT`               |
-| Персистентность           | AOF с манифестом и политиками fsync, загрузка RDB при запуске                               |
-| Безопасность              | `AUTH`, `requirepass`, `ACL WHOAMI`, `ACL GETUSER`, `ACL SETUSER`                           |
+| Область                   | Команды и поведение                                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Строки                    | `SET` (`EX`, `PX`, `EXAT`, `PXAT`), `GET`, `INCR`, `STRLEN`                                                  |
+| Ключи                     | `DEL`, `KEYS` с glob-шаблонами, `TYPE`, `EXPIRE`, `TTL`, удаление истёкших ключей при обращении и по таймеру |
+| Списки                    | `RPUSH`, `LPUSH`, `LPOP`, `LLEN`, `LRANGE`, блокирующий `BLPOP`                                              |
+| Потоки                    | `XADD`, `XRANGE`, `XREAD` с `BLOCK`                                                                          |
+| Отсортированные множества | `ZADD`, `ZREM`, `ZRANK`, `ZRANGE`, `ZCARD`, `ZSCORE`                                                         |
+| Геоданные                 | `GEOADD`, `GEOPOS`, `GEODIST`, `GEOSEARCH` по радиусу                                                        |
+| Битовые карты             | `SETBIT`, `GETBIT`, `BITCOUNT`, `BITOP`                                                                      |
+| Транзакции                | `MULTI`, `EXEC`, `DISCARD`, оптимистичная блокировка через `WATCH` и `UNWATCH`                               |
+| Pub/Sub                   | `SUBSCRIBE`, `PSUBSCRIBE`, `UNSUBSCRIBE`, `PUNSUBSCRIBE`, `PUBLISH`                                          |
+| Репликация                | Полная синхронизация, передача команд, автоматическое переподключение, `WAIT`                                |
+| Персистентность           | AOF с манифестом и политиками fsync, загрузка RDB при запуске                                                |
+| Безопасность              | `AUTH`, `requirepass`, `ACL WHOAMI`, `ACL GETUSER`, `ACL SETUSER`                                            |
 
 ## Getting started
 

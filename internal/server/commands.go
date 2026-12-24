@@ -51,6 +51,10 @@ var commands = map[string]command{
 	"keys": {(*Server).keys, 1, 1, 0},
 	"type": {(*Server).typeOf, 1, 1, 0},
 
+	"expire":    {(*Server).expire, 2, unlimited, writes},
+	"pexpireat": {(*Server).pexpireat, 2, unlimited, writes},
+	"ttl":       {(*Server).ttl, 1, 1, 0},
+
 	"get":    {(*Server).get, 1, 1, 0},
 	"set":    {(*Server).set, 2, unlimited, writes},
 	"incr":   {(*Server).incr, 1, 1, writes},

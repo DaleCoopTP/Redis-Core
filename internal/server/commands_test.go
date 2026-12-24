@@ -36,6 +36,40 @@ func TestCommands(t *testing.T) {
 			KEYS a* => [apple]
 			KEYS ?????? => [banana]
 			KEYS z* => []`,
+		"expiration": `
+			TTL k => :-2
+			EXPIRE k 10 => :0
+			SET k v => +OK
+			TTL k => :-1
+			EXPIRE k 10 XX => :0
+			EXPIRE k 10 GT => :0
+			EXPIRE k 100 => :1
+			TTL k => :100
+			EXPIRE k 200 NX => :0
+			EXPIRE k 50 GT => :0
+			EXPIRE k 300 xx gt => :1
+			EXPIRE k 400 LT => :0
+			EXPIRE k 20 LT => :1
+			TTL k => :20
+			SET k v => +OK
+			TTL k => :-1
+			EXPIRE k 10 LT => :1
+			EXPIRE k soon => -ERR value is not an integer or out of range
+			EXPIRE k soon MAYBE => -ERR Unsupported option MAYBE
+			EXPIRE k 10 NX GT => -ERR NX and XX, GT or LT options at the same time are not compatible
+			EXPIRE k 10 GT LT => -ERR GT and LT options at the same time are not compatible
+			EXPIRE k 9223372036854775 => -ERR invalid expire time in 'expire' command
+			EXPIRE k -9223372036854775808 => -ERR invalid expire time in 'expire' command
+			EXPIRE k 9000000000000000 => :1
+			TTL k => :9000000000000000
+			EXPIRE k -1 => :1
+			TTL k => :-2
+			RPUSH l a => :1
+			EXPIRE l 100 => :1
+			RPUSH l b => :2
+			TTL l => :100
+			EXPIRE l 0 => :1
+			TYPE l => +none`,
 		"bitmaps": `
 			SETBIT b 7 1 => :0
 			SETBIT b 7 1 => :1
@@ -122,6 +156,15 @@ func TestExpiration(t *testing.T) {
 		INCR k => :1`)
 	time.Sleep(150 * time.Millisecond)
 	client.expect("1", "GET", "k")
+
+	client.run(`
+		SET short v => +OK
+		EXPIRE short 1 => :1
+		GET short => v`)
+	time.Sleep(1050 * time.Millisecond)
+	client.run(`
+		GET short => nil
+		TTL short => :-2`)
 }
 
 func TestProtocolErrorClosesOnlyThatConnection(t *testing.T) {

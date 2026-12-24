@@ -148,6 +148,15 @@ func (c *testClient) expect(want string, args ...string) {
 	}
 }
 
+func (c *testClient) expectTTL(key string, set int) {
+	c.t.Helper()
+	reply := c.do("TTL", key)
+	seconds, err := strconv.Atoi(strings.TrimPrefix(reply, ":"))
+	if err != nil || seconds > set || seconds < set-int(2*replyTimeout.Seconds()) {
+		c.t.Errorf("TTL %s: got %q, want about %d", key, reply, set)
+	}
+}
+
 func (c *testClient) expectNext(want string) {
 	c.t.Helper()
 	if got := c.receive(); got != want {
